@@ -73,13 +73,13 @@ Alias skills are also provided for `code-review`, `plan-review`, `plan-reviwe`, 
 | Model | Provider | OpenRouter ID | Claude native | Codex external |
 |-------|----------|---------------|---------------|----------------|
 | Claude | Anthropic | built-in | lead | not used |
-| Codex / GPT | OpenAI | `openai/gpt-6.1-sol` | `codex` | lead, not external |
-| Gemini 4 Argon | Google | `google/gemini-4-argon` | Antigravity CLI (`agy`) | Antigravity CLI (`agy`) |
+| Codex / GPT | OpenAI | `openai/gpt-6.2-sol` | `codex` | lead, not external |
+| Gemini 4 Neon | Google | `google/gemini-4-neon` | Antigravity CLI (`agy`) | Antigravity CLI (`agy`) |
 | Kimi K3.1 Pro | Moonshot | `moonshotai/kimi-k3.1-pro` | pi | pi |
 | Grok 4.7 | xAI | `x-ai/grok-4.7` | pi | pi, disabled by default |
-| MiniMax M3 | MiniMax | `minimax/minimax-m3` | pi | pi |
-| GLM-5.3 | Zhipu AI | `z-ai/glm-5.3` | pi | pi |
-| Qwen 3.8 Max | Alibaba | `qwen/qwen3.8-max-0902` | `qwen` or pi | pi by default |
+| MiniMax M4 | MiniMax | `minimax/minimax-m4` | pi | pi |
+| GLM-5.4 | Zhipu AI | `z-ai/glm-5.4` | pi | pi |
+| Qwen 4 Max | Alibaba | `qwen/qwen4-max` | `qwen` or pi | pi by default |
 | MiMo V2.6 Pro | Xiaomi | `xiaomi/mimo-v2.6-pro` | pi | pi |
 | DeepSeek V4 Pro | DeepSeek | `deepseek/deepseek-v4-pro-0813` | pi | pi |
 

@@ -1,17 +1,17 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "models": [
     {
       "id": "gpt",
-      "name": "GPT 6.1 Sol",
-      "command": "pi --provider openrouter --model openai/gpt-6.1-sol -p",
+      "name": "GPT 6.2 Sol",
+      "command": "pi --provider openrouter --model openai/gpt-6.2-sol -p",
       "resume_flag": "-c",
       "enabled": true
     },
     {
       "id": "gemini",
-      "name": "Gemini 4 Argon",
-      "command": "pi --provider openrouter --model google/gemini-4-argon -p",
+      "name": "Gemini 4 Neon",
+      "command": "pi --provider openrouter --model google/gemini-4-neon -p",
       "resume_flag": "-c",
       "enabled": true
     },
@@ -31,22 +31,22 @@
     },
     {
       "id": "minimax",
-      "name": "MiniMax M3",
-      "command": "pi --provider openrouter --model minimax/minimax-m3 -p",
+      "name": "MiniMax M4",
+      "command": "pi --provider openrouter --model minimax/minimax-m4 -p",
       "resume_flag": "-c",
       "enabled": true
     },
     {
       "id": "glm5",
-      "name": "GLM-5.3",
-      "command": "pi --provider openrouter --model z-ai/glm-5.3 -p",
+      "name": "GLM-5.4",
+      "command": "pi --provider openrouter --model z-ai/glm-5.4 -p",
       "resume_flag": "-c",
       "enabled": true
     },
     {
       "id": "qwen",
-      "name": "Qwen 3.8 Max",
-      "command": "pi --provider openrouter --model qwen/qwen3.8-max-0902 -p",
+      "name": "Qwen 4 Max",
+      "command": "pi --provider openrouter --model qwen/qwen4-max -p",
       "resume_flag": "-c",
       "enabled": true
     },

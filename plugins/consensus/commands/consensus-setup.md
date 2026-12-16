@@ -123,13 +123,13 @@ The 9 built-in model slots and their CLI mappings:
 
 | Model ID | Name | OpenRouter (pi) | Native CLI |
 |----------|------|-------------------|------------|
-| `gpt` | GPT 6.1 Sol | `pi --provider openrouter --model openai/gpt-6.1-sol -p` | `codex` (if codex CLI installed — note: native codex uses whatever model your `~/.codex/config.toml` specifies, e.g. `gpt-6.1-sol`) |
-| `gemini` | Gemini via Antigravity | `pi --provider openrouter --model google/gemini-4-argon -p` | `agy` (if Antigravity CLI installed) |
+| `gpt` | GPT 6.2 Sol | `pi --provider openrouter --model openai/gpt-6.2-sol -p` | `codex` (if codex CLI installed — note: native codex uses whatever model your `~/.codex/config.toml` specifies, e.g. `gpt-6.2-sol`) |
+| `gemini` | Gemini via Antigravity | `pi --provider openrouter --model google/gemini-4-neon -p` | `agy` (if Antigravity CLI installed) |
 | `kimi` | Kimi K3.1 Pro | `pi --provider openrouter --model moonshotai/kimi-k3.1-pro -p` | OpenRouter only |
 | `grok` | Grok 4.7 | `pi --provider openrouter --model x-ai/grok-4.7 -p` | OpenRouter only |
-| `minimax` | MiniMax M3 | `pi --provider openrouter --model minimax/minimax-m3 -p` | OpenRouter only |
-| `glm5` | GLM-5.3 | `pi --provider openrouter --model z-ai/glm-5.3 -p` | OpenRouter only |
-| `qwen` | Qwen 3.8 Max | `pi --provider openrouter --model qwen/qwen3.8-max-0902 -p` | `qwen` (if qwen CLI installed) |
+| `minimax` | MiniMax M4 | `pi --provider openrouter --model minimax/minimax-m4 -p` | OpenRouter only |
+| `glm5` | GLM-5.4 | `pi --provider openrouter --model z-ai/glm-5.4 -p` | OpenRouter only |
+| `qwen` | Qwen 4 Max | `pi --provider openrouter --model qwen/qwen4-max -p` | `qwen` (if qwen CLI installed) |
 | `mimo` | MiMo V2.6 Pro | `pi --provider openrouter --model xiaomi/mimo-v2.6-pro -p` | OpenRouter only |
 | `deepseek` | DeepSeek V4 Pro | `pi --provider openrouter --model deepseek/deepseek-v4-pro-0813 -p` | OpenRouter only |
 
@@ -146,19 +146,19 @@ AskUserQuestion:
   header: "Models"
   multiSelect: true
   options:
-    - label: "GPT 6.1 Sol"
+    - label: "GPT 6.2 Sol"
       description: "{available via OpenRouter / available via codex CLI / not available}"
-    - label: "Gemini 4 Argon"
+    - label: "Gemini 4 Neon"
       description: "{available via OpenRouter / available via Antigravity CLI / not available}"
     - label: "Kimi K3.1 Pro"
       description: "{available via OpenRouter / not available}"
     - label: "Grok 4.7"
       description: "{available via OpenRouter / not available}"
-    - label: "MiniMax M3"
+    - label: "MiniMax M4"
       description: "{available via OpenRouter / not available}"
-    - label: "GLM-5.3"
+    - label: "GLM-5.4"
       description: "{available via OpenRouter / not available}"
-    - label: "Qwen 3.8 Max"
+    - label: "Qwen 4 Max"
       description: "{available via OpenRouter / available via qwen CLI / not available}"
     - label: "MiMo V2.6 Pro"
       description: "{available via OpenRouter / not available}"
@@ -277,8 +277,8 @@ Report results:
 ```
 ## Smoke Test Results
 
-- GPT 6.1 Sol: PASS
-- Gemini 4 Argon: PASS
+- GPT 6.2 Sol: PASS
+- Gemini 4 Neon: PASS
 - Kimi K3.1 Pro: FAIL — {error or empty output}
 - ...
 ```
