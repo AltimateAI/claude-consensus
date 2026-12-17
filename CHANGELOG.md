@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.10.0] - 2026-12-16
+
+### Changed
+
+- Default panel moved to the newest model in five slots on OpenRouter: `openai/gpt-6.2-sol` (was `gpt-6.1-sol`, same price), `google/gemini-4-neon` (was `gemini-4-argon`; $3/$15 vs $4/$20 per Mtok), `minimax/minimax-m4` (was `minimax-m3`; $0.80/$3.10 vs $0.30/$1.20), `z-ai/glm-5.4` (was `glm-5.3`; $1.40/$4.40 vs $0.07/$1.40), `qwen/qwen4-max` (was `qwen3.8-max-0902`; $1.43/$4.28 vs $2/$6). MiniMax and GLM cost more per token; Gemini and Qwen cost less. Kimi, Grok, MiMo and DeepSeek are unchanged. Codex's `gemini` slot runs through `agy` and is unaffected.
+- pi 1.5.0's catalog does not list `minimax/minimax-m4` or `z-ai/glm-5.4` yet, so pi warns "Using custom model id" for both and sends its default request limits.
+- Existing `~/.claude/consensus.json` and `~/.codex/consensus.json` files keep their current commands until setup is re-run.
+- Plugin metadata bumped to v1.10.0.
+
 ## [1.9.0] - 2026-11-02
 
 ### Fixed
